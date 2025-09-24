@@ -68,3 +68,14 @@ h1 {
     display: flex;
     justify-content: space-evenly;
 }
+
+.container-exerciciob {
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.container-desafio {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}
