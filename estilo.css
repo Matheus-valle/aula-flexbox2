@@ -36,23 +36,35 @@ h1 {
 /* Insira o código abaixo */
 
 .container1 {
-    
+    flex-direction: row;
+    display: flex;
 }
 
 .container2 {
+    flex-direction: row;
+    display: flex;
+    justify-content: center;
     
 }
 
 .container3 {
+    flex-direction: row;
+    display: flex;
+    justify-content: flex-end;
    
 }
 
 .container4 {
+    display: flex;
+    justify-content: space-between;
     
 }
 .container5 {
+    display: flex;
+    justify-content: space-around;
     
 }
-.container-6 {
-    
+.container6 {
+    display: flex;
+    justify-content: space-evenly;
 }
